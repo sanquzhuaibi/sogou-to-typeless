@@ -91,7 +91,7 @@ python scripts/run_pipeline.py -i PATH\to\backup.bin -o out --config config.json
 1. Do **not** paste the user’s real vocabulary into chat logs, commits, PRs, or examples.
 2. Do **not** commit `*.bin`, `out/`, or `config.json` if it contains private place/name lists the user considers sensitive.
 3. Use only synthetic samples under `examples/` in documentation.
-4. If demonstrating output shape, invent placeholder terms (e.g. `示例计费模型`).
+4. If demonstrating output shape, invent placeholder terms (e.g. `示例领域方案`). Do not reuse a user's real industry jargon in docs/examples.
 
 ## Troubleshooting
 
