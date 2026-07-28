@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+out/
+dist/
+*.bin
+config.json
+.DS_Store
+Thumbs.db
